@@ -1,0 +1,5 @@
+{
+  "name": "AutoFlow -1",
+  "description": "A web-based platform that allows student developers to automate their code deployment process using GitHub integration and pre-configured CI/CD pipelines. It simplifies pipeline setup, monitors build statuses, and streamlines deployment to services like Vercel or Firebase.",
+  "requestFramePermissions": []
+}
